@@ -1,0 +1,5 @@
+bin/
+lib/*.jar
+*.class
+.DS_Store
+.env
